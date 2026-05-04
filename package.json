@@ -1,0 +1,12 @@
+{
+  "name": "backend-evaluation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Evaluation scripts and logging middleware",
+  "scripts": {
+    "test-log": "node --env-file=.env logging_middleware/testLog.js",
+    "vehicle-scheduling": "node --env-file=.env vehicle_scheduling/run.js",
+    "priority-inbox": "node --env-file=.env priority_inbox/top10Notifications.js"
+  }
+}
